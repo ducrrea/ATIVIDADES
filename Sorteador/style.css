@@ -1,0 +1,37 @@
+
+ body {
+     background-color: #e69abd;
+     font-family: 'Segoe UI', sans-serif;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     color: #fff;
+     padding: 20px;
+ }
+
+ /* Botão */
+ .btn {
+     display: block;
+     width: 300px;
+     padding: 15px;
+     background-color: #a3518a;
+     color: white;
+     border: none;
+     border-radius: 10px;
+     font-weight: bold;
+     text-transform: uppercase;
+     cursor: pointer;
+     margin-top: 20px;
+ }
+
+ /* Um card separado para as respostas do sistema */
+ #resp {
+     margin-top: 25px;
+     padding: 20px;
+     border-radius: 15px;
+     background-color: #f3bfdf;
+     color: #4b2341;
+     width: 100%;
+     max-width: 500px;
+     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+ }
